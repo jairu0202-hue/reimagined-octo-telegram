@@ -62,3 +62,20 @@ python -m unittest discover -s tests -v
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Example session
+
+```bash
+$ python -m dev_journal add --tag git "git stash pop restores stashed changes"
+Saved: git stash pop restores stashed changes
+
+$ python -m dev_journal add --tag web "CORS errors often mean the dev origin is not allowed"
+Saved: CORS errors often mean the dev origin is not allowed
+
+$ python -m dev_journal search git
+2026-12-13 23:42 [git]  git stash pop restores stashed changes
+
+$ python -m dev_journal list --limit 5
+2026-12-13 23:42 [git]  git stash pop restores stashed changes
+2026-12-13 23:43 [web]  CORS errors often mean the dev origin is not allowed
+```
